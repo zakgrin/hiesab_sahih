@@ -1,0 +1,29 @@
+version: 1
+project:
+  id: 00b8f828-6f03-46b5-9506-251026a1147f
+  title: "إرشاد أولي الألباب إلى حكم تقدير الأشهر بالحساب"
+  subtitle: "بحث حر لا يتقيد بالمذاهب الفهية ولكن ما قام به الدليل"
+  authors: 
+    - name: "ابن يوسف زكريا الطرابلسي"
+  # github: https://github.com/zakgrin/hiesab_sahih
+  toc:
+    - file: 01.md
+    - file: 02.md
+    - file: 03.md
+    - file: 04.md
+  exports:
+    - format: typst
+      template: templates/arabic-typst
+      output: pdf/defining_months_by_hiesab.pdf
+      articles:
+        - file: 01.md
+        - file: 02.md
+        - file: 03.md
+        - file: 04.md
+site:
+  template: book-theme
+  options:
+    style: custom.css
+    logo_text: "إرشاد أولي الألباب في حكم تقدير الأشهر بالحساب" 
+  parts:
+    primary_sidebar_footer: "تأليف ابن يوسف زكريا الطرابلسي"
