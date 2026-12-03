@@ -1,0 +1,217 @@
+/* Make everything right-to-left */
+html,
+body,
+#skip-to-frontmatter,
+main,
+article,
+.article-grid,
+.prose {
+  direction: rtl;
+  text-align: right;
+}
+
+article p {
+  text-align: justify;
+}
+
+/* Arabic-friendly font */
+body {
+  font-family: "Amiri", "Noto Naskh Arabic", "Traditional Arabic", serif;
+  line-height: 1;
+}
+
+/* Keep code, math and URLs left-to-right */
+pre,
+code,
+.katex,
+.math,
+a[href^="http"] {
+  direction: ltr;
+  unicode-bidi: plaintext;
+  text-align: left;
+}
+
+/* Flip lists and block quotes */
+ul,
+ol {
+  padding-right: 1.5rem;
+  padding-left: 0;
+}
+
+blockquote {
+  border-right: 4px solid #ccc;
+  border-left: none;
+  padding-right: 1rem;
+  padding-left: 0;
+}
+
+
+
+.badge-warning {
+  background-color: #f0ad4e;
+  color: #000;
+  padding: 0em 0.5em;
+  border-radius: 1rem;
+  font-size: 0.8em;
+  font-weight: 600;
+}
+
+
+
+body {
+  direction: rtl;
+  text-align: right;
+  unicode-bidi: embed;
+}
+
+.center {
+  text-align: center;
+}
+
+h5 {
+    line-height: 1.5;
+    margin-top: 1em;
+    margin-bottom: 0.5em;
+}
+
+p {
+    font-size: 20px;  
+}
+
+.bd-main .bd-content .bd-article-container {
+  max-width: 100%;
+}
+
+.parent-container {
+  text-align: left; /* Align child elements to the left */
+  /* Ensure that the parent does not impose RTL alignment on child positioning */
+}
+
+/* Source element styles */
+.source {
+  background-color: #79ec15;
+  color: #fff;
+    margin-left: 0; /* Ensure the margin starts from the left */
+    text-align: left; /* Align text within the element to the left */
+    direction: ltr;
+    display:inline-block; /* Ensure the element takes up its own line */
+}
+
+.bd-theme-light {
+  /* Light Mode Palette */
+}
+
+/* Dark Mode Palette (defined within the dark theme scope) */
+:root {
+  --light-background: #F8F4E3; /* Islamic Beige */
+  --light-text-primary: #4A433C; /* Warm dark brown text */
+  --light-border-quran: #7FB9B9; /* Soft teal/aqua */
+  --light-border-hadith: #8BC34A; /* Natural green */
+  --light-border-athar: #6495ED; /* Calm blue */
+  --light-border-tafsir: #E67E22; /* Warm orange/terracotta */
+  
+  --dark-background: #29313d; /* Original dark background */
+  --dark-text-primary: #ffffff; /* Light text */
+  --dark-border-quran: #00ffff; /* Original bright cyan */
+  --dark-border-hadith: #11ff00; /* Original bright green */
+  --dark-border-athar: #002aff; /* Original bright blue */
+  --dark-border-tafsir: #ff9500; /* Original bright orange */
+}
+
+html[class="light"] {
+  --background-color: var(--light-background);
+  --text-color: var(--light-text-primary);
+  --border-quran: var(--light-border-quran);
+  --border-hadith: var(--light-border-hadith);
+  --border-athar: var(--light-border-athar);
+  --border-tafsir: var(--light-border-tafsir);
+}
+
+html[class="dark"] {
+  --background-color: var(--dark-background);
+  --text-color: var(--dark-text-primary);
+  --border-quran: var(--dark-border-quran);
+  --border-hadith: var(--dark-border-hadith);
+  --border-athar: var(--dark-border-athar);
+  --border-tafsir: var(--dark-border-tafsir);
+}
+
+blockquote {
+    direction: rtl;
+    text-align: right;
+    border-radius: 20px;
+    /* padding: 0rem; */
+    /* border-left: none; */
+    background-color: var(--background-color);
+    color: var(--text-color);
+    /* margin-bottom: 0; */
+}
+
+blockquote.quran {
+    border-right: 4px solid var(--border-quran);
+    border-left: 4px solid var(--border-quran);
+}
+
+blockquote.hadith {
+  border-right: 4px solid var(--border-hadith);
+  border-left: 4px solid var(--border-hadith);
+
+}
+
+blockquote.athar {
+  border-right: 4px solid var(--border-athar);
+  border-left: 4px solid var(--border-athar);
+}
+
+blockquote.tafsir {
+  border-right: 4px solid var(--border-tafsir);
+  border-left: 4px solid var(--border-tafsir);
+}
+
+.athar {
+  direction: rtl;
+  text-align: right;
+  margin: 1.5rem 0;
+}
+
+.athar blockquote {
+  border-right: 4px solid #0d6efd;
+  border-left: none;
+  padding-right: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.athar .attribution {
+  display: block;
+  font-size: 0.9em;
+  color: #6c757d;
+  margin-top: 0.4rem;
+}
+
+/* Replaces {grid} + {bdg-link-primary-line} */
+.badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: -1rem;
+  margin-bottom: 1rem;
+}
+
+.bdg-link-primary-line {
+  display: inline-block;
+  padding: 0.25em 0.65em;
+  font-size: 0.85em;
+  font-weight: 600;
+  color: #0d6efd;
+  background-color: transparent;
+  border: 1px solid #0d6efd;
+  border-radius: 0.375rem;
+  text-decoration: none;
+  transition: all 0.15s ease-in-out;
+}
+
+.bdg-link-primary-line:hover {
+  color: #fff;
+  background-color: #3a7fe7;
+  text-decoration: none;
+}
